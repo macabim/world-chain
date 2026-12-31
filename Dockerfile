@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.10
-FROM docker.io/library/rust:1.95.0-bookworm AS base
+FROM docker.io/library/rust:1.99.0-bookworm AS base
 
 RUN --mount=type=cache,target=/usr/local/cargo/registry \
   --mount=type=cache,target=/usr/local/cargo/git \
